@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      let num = Number(prompt("Enter a number"));
+if (isNaN(num)) {
+    console.log("Invalid input");
+} else {
+    console.log("Round:", Math.round(num));
+    console.log("Floor:", Math.floor(num));
+    console.log("Ceil:", Math.ceil(num));
+    console.log("Absolute:", Math.abs(num));
+}
+let randomNumber = Math.floor(Math.random() * 10) + 1;
+console.log("Random Number:", randomNumber);
+let dice = Math.floor(Math.random() * 6) + 1;
+console.log("Dice Roll:", dice);
+let coin = Math.floor(Math.random() * 2);
+if (coin === 0) {
+    console.log("Coin Toss: Heads");
+} else {
+    console.log("Coin Toss: Tails");
+}
+let guess = Number(prompt("Guess a number from 1 to 10"));
+if (isNaN(guess)) {
+    console.log("Invalid input");
+} else if (guess === randomNumber) {
+    console.log("Correct Guess!");
+} else {
+    console.log("Wrong Guess!");
+    console.log("Correct Number:", randomNumber);
+}
+    </script>
+</body>
+</html>
